@@ -1,13 +1,13 @@
 ### Olá Eu sou o FamousLuisin
 
 - 🧑‍🦱 Me chamo Luís Filipe
-- 🌱 Estudando Java e Python
+- 🌱 Estudando Java e TypeScript
 - 😄 Pronomes: ele/dele
 - 📖 Fazendo faculdade de Ciencia da computação
 
 <div>
   <a>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FamousLuisin&theme=radical&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook&layout=compact&langs_count=6">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FamousLuisin&theme=radical&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook,python&layout=compact&langs_count=6">
   </a>
 </div>
 
