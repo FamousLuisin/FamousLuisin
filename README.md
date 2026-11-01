@@ -1,9 +1,8 @@
 ### Olá Eu sou o FamousLuisin
 
 - 🧑‍🦱 Me chamo Luís Filipe
-- 🌱 Estudando Java e TypeScript
-- 😄 Pronomes: ele/dele
-- 📖 Fazendo faculdade de Ciencia da computação
+- 🌱 Sou desenvolvedor full stack
+- 📖 Tenho conhecimento de Java, Docker, TypeScript, Go, Github Actions, Spring, React, Angular
 
 <div>
   <a>
