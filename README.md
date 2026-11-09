@@ -5,9 +5,10 @@
 - 📖 Tenho conhecimento de Java, Docker, TypeScript, Go, Github Actions, Spring, React, Angular
 
 <div>
-  <a>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FamousLuisin&theme=radical&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook,python&layout=compact&langs_count=6">
-  </a>
+  <img
+    height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=FamousLuisin&theme=radical&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook,python&layout=normal&langs_count=6"
+  />
 </div>
 
 <div>
