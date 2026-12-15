@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=160&text=Luís%20Filipe&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%28a%29%20de%20Software&descSize=18&descAlignY=68" width="100%" alt="Luis Filipe Melo, Desenvolvedor de Software" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=160&text=Luís%20Filipe&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%20de%20Software&descSize=18&descAlignY=68" width="100%" alt="Luis Filipe Melo, Desenvolvedor de Software" />
  
 <br/><br/>
  
